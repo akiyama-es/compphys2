@@ -1,0 +1,237 @@
+1901 Wilhelm Röntgen
+1902 Hendrik Lorentz
+1902 Pieter Zeeman
+1903 Henri Becquerel
+1903 Pierre Curie
+1903 Marie Curie
+1904 Lord Rayleigh
+1905 Philipp Lenard
+1906 J.J. Thomson
+1907 Albert Michelson
+1908 Gabriel Lippmann
+1909 Guglielmo Marconi
+1909 Ferdinand Braun
+1910 Johannes van der Waals
+1911 Wilhelm Wien
+1912 Gustaf Dalén
+1913 Heike Kamerlingh Onnes
+1914 Max von Laue
+1915 William Henry Bragg
+1915 William Lawrence Bragg
+1916 NA
+1917 Charles Barkla
+1918 Max Planck
+1919 Johannes Stark
+1920 Charles Édouard Guillaume
+1921 Albert Einstein
+1922 Niels Bohr
+1923 Robert Millikan
+1924 Manne Siegbahn
+1925 James Franck
+1925 Gustav Hertz
+1926 Jean Perrin
+1927 Arthur Compton
+1927 C.T.R. Wilson
+1928 Owen Richardson
+1929 Louis de Broglie
+1930 C.V. Raman
+1931 NA
+1932 Werner Heisenberg
+1933 Erwin Schrödinger
+1933 Paul Dirac
+1934 NA
+1935 James Chadwick
+1936 Victor Hess
+1936 Carl Anderson
+1937 Clinton Davisson
+1937 George Paget Thomson
+1938 Enrico Fermi
+1939 Ernest Lawrence
+1940 NA
+1941 NA
+1942 NA
+1943 Otto Stern
+1944 Isidor Rabi
+1945 Wolfgang Pauli
+1946 Percy Bridgman
+1947 Edward Appleton
+1948 Patrick Blackett
+1949 Hideki Yukawa
+1950 Cecil Powell
+1951 John Cockcroft
+1951 Ernest Walton
+1952 Felix Bloch
+1952 Edward Purcell
+1953 Frits Zernike
+1954 Max Born
+1954 Walther Bothe
+1955 Willis Lamb
+1955 Polykarp Kusch
+1956 William Shockley
+1956 John Bardeen
+1956 Walter Brattain
+1957 Chen-Ning Yang
+1957 Tsung-Dao Lee
+1958 Pavel Cherenkov
+1958 Ilya Frank
+1958 Igor Tamm
+1959 Emilio Segrè
+1959 Owen Chamberlain
+1960 Donald Glaser
+1961 Robert Hofstadter
+1961 Rudolf Mössbauer
+1962 Lev Landau
+1963 Eugene Wigner
+1963 Maria Goeppert Mayer
+1963 J. Hans D. Jensen
+1964 Charles Townes
+1964 Nikolay Basov
+1964 Alexander Prokhorov
+1965 Shinichiro Tomonaga
+1965 Julian Schwinger
+1965 Richard Feynman
+1966 Alfred Kastler
+1967 Hans Bethe
+1968 Luis Alvarez
+1969 Murray Gell-Mann
+1970 Hannes Alfvén
+1970 Louis Néel
+1971 Dennis Gabor
+1972 John Bardeen
+1972 Leon Cooper
+1972 John Robert Schrieffer
+1973 Leo Esaki
+1973 Ivar Giaever
+1973 Brian Josephson
+1974 Martin Ryle
+1974 Antony Hewish
+1975 Aage Bohr
+1975 Ben Mottelson
+1975 James Rainwater
+1976 Burton Richter
+1976 Samuel Ting
+1977 Philip Anderson
+1977 Nevill Mott
+1977 John Van Vleck
+1978 Pyotr Kapitsa
+1978 Arno Penzias
+1978 Robert Wilson
+1979 Sheldon Glashow
+1979 Abdus Salam
+1979 Steven Weinberg
+1980 James Cronin
+1980 Val Fitch
+1981 Nicolaas Bloembergen
+1981 Arthur Schawlow
+1981 Kai Siegbahn
+1982 Kenneth Wilson
+1983 Subrahmanyan Chandrasekhar
+1983 William Fowler
+1984 Carlo Rubbia
+1984 Simon van der Meer
+1985 Klaus von Klitzing
+1986 Ernst Ruska
+1986 Gerd Binnig
+1986 Heinrich Rohrer
+1987 Georg Bednorz
+1987 Karl Alex Müller
+1988 Leon Lederman
+1988 Melvin Schwartz
+1988 Jack Steinberger
+1989 Norman Ramsey
+1989 Hans Dehmelt
+1989 Wolfgang Paul
+1990 Jerome Friedman
+1990 Henry Kendall
+1990 Richard Taylor
+1991 Pierre-Gilles de Gennes
+1992 Georges Charpak
+1993 Russell Hulse
+1993 Joseph Taylor
+1994 Bertram Brockhouse
+1994 Clifford Shull
+1995 Martin Perl
+1995 Frederick Reines
+1996 David Lee
+1996 Douglas Osheroff
+1996 Robert Richardson
+1997 Steven Chu
+1997 Claude Cohen-Tannoudji
+1997 William Phillips
+1998 Robert Laughlin
+1998 Horst Störmer
+1998 Daniel Tsui
+1999 Gerard 't Hooft
+1999 Martinus Veltman
+2000 Zhores Alferov
+2000 Herbert Kroemer
+2000 Jack Kilby
+2001 Eric Cornell
+2001 Wolfgang Ketterle
+2001 Carl Wieman
+2002 Raymond Davis Jr.
+2002 Masatoshi Koshiba
+2002 Riccardo Giacconi
+2003 Alexei Abrikosov
+2003 Vitaly Ginzburg
+2003 Anthony Leggett
+2004 David Gross
+2004 David Politzer
+2004 Frank Wilczek
+2005 Roy Glauber
+2005 John Hall
+2005 Theodor Hänsch
+2006 John Mather
+2006 George Smoot
+2007 Albert Fert
+2007 Peter Grünberg
+2008 Yoichiro Nambu
+2008 Makoto Kobayashi
+2008 Toshihide Maskawa
+2009 Charles Kao
+2009 Willard Boyle
+2009 George Smith
+2010 Andre Geim
+2010 Konstantin Novoselov
+2011 Saul Perlmutter
+2011 Brian Schmidt
+2011 Adam Riess
+2012 Serge Haroche
+2012 David Wineland
+2013 François Englert
+2013 Peter Higgs
+2014 Isamu Akasaki
+2014 Hiroshi Amano
+2014 Shuji Nakamura
+2015 Takaaki Kajita
+2015 Arthur McDonald
+2016 David Thouless
+2016 Duncan Haldane
+2016 Michael Kosterlitz
+2017 Rainer Weiss
+2017 Barry Barish
+2017 Kip Thorne
+2018 Arthur Ashkin
+2018 Gérard Mourou
+2018 Donna Strickland
+2019 James Peebles
+2019 Michel Mayor
+2019 Didier Queloz
+2020 Roger Penrose
+2020 Reinhard Genzel
+2020 Andrea Ghez
+2021 Syukuro Manabe
+2021 Klaus Hasselmann
+2021 Giorgio Parisi
+2022 Alain Aspect
+2022 John Clauser
+2022 Anton Zeilinger
+2023 Anne L'Huillier
+2023 Ferenc Krausz
+2023 Pierre Agostini
+2024 John Hopfield
+2024 Geoffrey Hinton
+2025 John Clarke
+2025 Michel Devoret
+2025 John M. Martinis
+2026 Francis Halzen
