@@ -1,0 +1,173 @@
+\documentclass[a4paper,12pt]{jsarticle}
+
+%%%%%%%%%%%%%%%% パッケージの指定 %%%%%%%%%%%%%%%%
+\usepackage[top=20truemm,bottom=40truemm,left=40truemm,right=40truemm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{bm}
+\usepackage{braket}
+\usepackage{cases}
+\usepackage{dsfont}
+\usepackage[dvipdfmx]{hyperref,graphicx}
+\usepackage{pxjahyper}
+\usepackage{fancyhdr}
+\usepackage{here}
+\usepackage{listings}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%%%%%%%%%%% 式番号を（節番号.連番）に設定 %%%%%%%%%%%
+\makeatletter
+\@addtoreset{equation}{section}
+\def\theequation{\thesection.\arabic{equation}}
+\makeatother
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%%%%%%%%%%%%%% サンプルコード表示設定 %%%%%%%%%%%%%%
+\renewcommand{\lstlistingname}{ソースコード}
+\lstset{
+  basicstyle={\ttfamily},
+  identifierstyle={\small},
+  commentstyle={\smallitshape},
+  keywordstyle={\small\bfseries},
+  ndkeywordstyle={\small},
+  stringstyle={\small\ttfamily},
+  frame={tb},
+  breaklines=true,
+  columns=[l]{fullflexible},
+  numbers=left,
+  xrightmargin=0zw,
+  xleftmargin=3zw,
+  numberstyle={\scriptsize},
+  stepnumber=1,
+  numbersep=1zw,
+  lineskip=-0.5ex
+}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%%%%%%%%%%%%%%%% 文書の表題を設定 %%%%%%%%%%%%%%%%
+\title{計算物理学II 第3回レポート課題}
+%\author{氏名\\学籍番号\\所属}
+\date{提出期限 : 2026年12月21日}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+\maketitle
+
+以下の共通課題\ref{sec:collatz}, \ref{sec:pearson}の全てと，選択課題\ref{sec:ai_assist}, \ref{sec:num_instability}の中から少なくとも1つを選んで取り組み，その結果を\LaTeX でレポートにまとめよ．
+レポート作成にあたっては，以下の点に留意せよ．
+\begin{itemize}
+    \item レポートにはタイトルを付け，{\bf 氏名，学籍番号，所属，レポート作成日}を記載すること．
+    \item レポート作成時に，この.pdfファイルのソースファイル（\texttt{lecture8/report3/main.tex}）を活用しても構わない．
+    \item 読みやすいように体裁の整ったレポート作成を心がけて欲しい．
+    \item レポート作成のために実装した{\bf .pyファイル}およびレポートの{\bf .pdfファイル}をmanabaに提出すること．
+    \item レポートの内容に関する質問は随時受け付ける．ただし，提出期限直前の質問には対応が間に合わない場合があるため，余裕をもって質問すること．
+\end{itemize}
+
+なお，共通問題に続くアンケートにもご協力ください．
+
+\section*{共通課題}
+
+\section{}
+\label{sec:collatz}
+
+以下の漸化式で定義される数列$\{a_{n}\}_{n=1,2,\cdots}$を考える．
+ただし，$a_{1}$は正の整数とする．
+\begin{align}
+    a_{n+1}
+    =
+    \begin{cases}
+        a_{n}/2 &\quad\quad {\rm if}~n\in2\mathbb{Z},\\
+        3a_{n}+1 &\quad\quad {\rm if}~n\notin2\mathbb{Z}.
+    \end{cases}
+\end{align}
+Collatz予想によれば，任意の正の整数$a_{1}$に対して，$a_{c}=1$となるような整数$c$が存在するとされている．\\
+
+\noindent {\bf (A)}
+$a_{1}=100$の場合の整数値$c$を求めよ．
+また，横軸を$n(=1,2,\cdots,c)$，縦軸を$a_{n}$として，数列$\{a_{n}\}$の値を図示せよ．\\
+
+\noindent {\bf (B)}
+前問{\bf (A)}とは異なる$a_{1}$を自分で設定し，横軸を$n(=1,2,\cdots,c)$，縦軸を$a_{n}$として，数列$\{a_{n}\}$の値を図示せよ．
+
+
+\section{}
+\label{sec:pearson}
+
+二つのデータセット$x=(x_{1},x_{2},\cdots,x_{n})$と$y=(y_{1},y_{2},\cdots,y_{n})$に対し，以下の式で定義される$r$をPearson(ピアソン)相関係数と呼ぶ．
+\begin{align}
+\label{eq:pearson}
+    r=
+    \frac{\sum_{i=1}^{n}(x_{i}-\bar{x})(y_{i}-\bar{y})}{(n-1)\sigma_{x}\sigma_{y}}.
+\end{align}
+ここで，$\bar{x}$と$\bar{y}$は$x$と$y$の平均であり，$\sigma_{x}$と$\sigma_{y}$は標準偏差である．
+$r$の値から，二つのデータセットの間の相関が分かる．
+例えば，$r=1$の場合，二つのデータは同じ方向に変化（片方が増加すればもう片方も増加）する．このことを正の相関があるという．
+反対に，$r=-1$の場合，二つのデータは逆の方向に変化（片方が増加すればもう片方は減少）する．このことを負の相関があるという．
+また，$r=0$の場合，二つのデータの間には相関がないことを意味する．
+
+\texttt{lecture8/report3/data}の中に\texttt{data1}，\texttt{data2}，\texttt{data3}という名前の三つの\texttt{.csv}ファイルが格納されている．
+これらの\texttt{.csv}ファイルにはあるルールに従って生成された乱数のデータが保存されている．
+そこで，各々の\texttt{.csv}ファイルに対して，一列目をデータセット$x$，二列目をデータセット$y$として式\eqref{eq:pearson}のPearson相関係数を計算せよ．
+さらに，データセット$x$とデータセット$y$を散布図として可視化し，Pearson相関係数が正しく計算されていることを確認せよ．
+レポートには，Pearson相関係数と散布図を掲載し，それらがどの\texttt{.csv}ファイルから得られたものか明記すること．\\
+
+\noindent {\bf (Hint)} 
+
+\begin{itemize}
+    \item Pearson相関係数を計算するには平均と標準偏差の計算が必要である．これらの量を定義通り計算するコードを書いても良いが，\texttt{statistics}モジュールを\texttt{import}すれば，これらの量を即座に得ることができる．例えば，データセット$x$を\texttt{xList}というリストで管理した場合，\texttt{statistics.mean(xList)}で$\bar{x}$を，\texttt{statistics.stdev(xList)}で$\sigma_{x}$を得ることができる．
+\end{itemize}
+
+
+
+\section*{アンケート}
+
+この項目は成績とは無関係です．
+\href{https://forms.gle/4YoBNhxuMooQhJ14A}{こちら（クリック）}のGoogleフォームよりアンケートにご協力ください．
+
+\clearpage
+
+\appendix
+\renewcommand{\thesection}{\Alph{section}}
+
+\section*{選択課題}
+
+\section{}
+\label{sec:ai_assist}
+
+本レポート課題のために作成した{\bf .pyファイル}を，生成AIを用いてリファクタリングしてみよ．
+
+ここで，リファクタリングとは，ソースコードの構造や記述方法を改善し，原則としてその出力内容を変えないまま，ソースコードの読みやすさや保守性を高めることをいう．
+
+レポートには，使用した生成AIを明記した上で，リファクタリングを行った結果，どのような変更が加えられたか，また，リファクタリングがどのような点で有用であるか（あるいは弊害があるか）について，簡単なコメントを記述せよ．なお，生成AIが提案した変更をそのまま採用する必要はなく，各変更の内容や妥当性を確認したうえで，必要に応じて修正してよい．
+
+この課題に取り組む場合，以下の点に留意せよ．
+\begin{itemize}
+    \item 使用する生成AIは各自が自由に選んでよい．自身が作成した.pyファイルを生成AIに読み込ませる方法としては，ソースコードをコピペする，ファイルをアップロードする，デスクトップアプリを利用する，などが考えられる．各自が取り組みやすい方法を選ぶこと．
+    \item 生成AIに.pyファイルを読み込ませ，「リファクタリングして」などと依頼すればよい．
+    \item {\bf 生成AIによる変更を反映した.pyファイルは，元のファイルとは別名で保存すること．}
+    \item 本課題に取り組んだ場合，リファクタリング前の.pyファイルとリファクタリング後の.pyファイルの{\bf 二種類を提出せよ}．それぞれがどちらのファイルであるか，レポート内で説明するか，ファイル名から判別できるようにすること．
+\end{itemize}
+
+\section{}
+\label{sec:num_instability}
+
+以下の関数を考える．ただし，$x\in\mathbb{R}$とする．
+\begin{align}
+\label{eq:fx}
+    f(x)=
+    \frac{1-\cos x}{x^{2}}.
+\end{align}\\
+
+\noindent {\bf (A)}
+$x\in[0,10]$の範囲について, $f(x)$のグラフを描け．\\
+
+\noindent {\bf (B)}
+$x=1.2\times 10^{-8}$における$f(x)$の値を数値計算せよ．
+前問{\bf (A)}で描いたグラフを踏まえ，あるいは$\lim_{x\to0} f(x)$の極限値を考え，数値計算の結果が妥当かどうかを考察せよ．
+妥当でない結果が得られている場合には，正しい結果を得るためにどのような改善策があり得るかを考え，その改善策が有効かどうかを検証せよ．
+
+
+%\bibliographystyle{unsrt}
+%\bibliography{bib/ref}
+
+\end{document}
