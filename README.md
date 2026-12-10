@@ -15,7 +15,7 @@
 * [第6回：数値計算プログラミング入門（3）：関数](lecture6/lecture_material_6.pdf)
 * [第7回：数値計算プログラミング入門（4）：リスト，タプル，辞書](lecture7/lecture_material_7.pdf)
 * [第8回：数値計算プログラミング入門（5）：データの入出力](lecture8/lecture_material_8.pdf)
-* 第9回：数値計算プログラミング入門（6）：ライブラリの活用
+* [第9回：数値計算プログラミング入門（6）：ライブラリの活用](lecture9/lecture_material_9.pdf)
 * 第10回：課題演習
 
 
@@ -29,8 +29,8 @@
  
 ### アンケートへの回答
 * [第1回アンケート](reply/report1/summary.md)
-<!--
 * [第2回アンケート](reply/report2/summary.md)
+<!--
 * [第3回アンケート](reply/report3/summary.md)
 * [第4回アンケート](reply/report4/summary.md)
 -->
