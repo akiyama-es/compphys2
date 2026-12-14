@@ -16,16 +16,14 @@
 * [第7回：数値計算プログラミング入門（4）：リスト，タプル，辞書](lecture7/lecture_material_7.pdf)
 * [第8回：数値計算プログラミング入門（5）：データの入出力](lecture8/lecture_material_8.pdf)
 * [第9回：数値計算プログラミング入門（6）：ライブラリの活用](lecture9/lecture_material_9.pdf)
-* 第10回：課題演習
+* [第10回：課題演習](lecture10/lecture_material_10.pdf)
 
 
 ### レポート課題
 * [第1回レポート課題](lecture4/report1.pdf)
 * [第2回レポート課題](lecture6/report2.pdf)
 * [第3回レポート課題](lecture8/report3.pdf)
-<!-- 
 * [第4回レポート課題](lecture10/report4.pdf)
--->
  
 ### アンケートへの回答
 * [第1回アンケート](reply/report1/summary.md)
